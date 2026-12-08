@@ -68,6 +68,14 @@ Each pair plays twice per season. Rivalry weeks are H2H only — no league media
 5. MerkDaddy36 1-1 vs CHRISMERKELDUH — MerkDaddy36 wins overall (278.56 to 254.2)
 6. avobttam 1-1 vs Bustersx8 — avobttam wins overall (304.35 to 287.8)
 
+**2026 Rivalry Week Results:**
+1. jblack511 2-0 vs MJBlack (324.44 to 224.44)
+2. cbova1222 2-0 vs NickBova (329.86 to 256.7)
+3. TurtleNeckTie 2-0 vs eejacobs (280.37 to 220.08)
+4. CHRISMERKELDUH 2-0 vs MerkDaddy36 (273.8 to 252.72)
+5. djbogardus72 1-1 vs jhayes3134 — djbogardus72 wins overall (298.88 to 277.46)
+6. Bustersx8 1-1 vs avobttam — Bustersx8 wins overall (294.87 to 290.78)
+
 ---
 
 ## ANNUAL SCHEDULE GENERATION (12 teams · 14 weeks)
