@@ -83,6 +83,22 @@ SLOT_ELIGIBILITY = {
 # Bracket labels for W15-17, keyed year -> week -> "NameA|NameB" (sorted).
 # Kept in sync with PLAYOFF_BRACKET_INFO in index.html.
 PLAYOFF_BRACKET_INFO = {
+    2026: {   # week 17 pairings: add once week 16 is final
+        15: {
+            'Jake Blackwell|Nick Bova': 'Winners Bracket - Round 1',
+            'Andrew Bova|Jared Hayes': 'Winners Bracket - Round 1',
+            'Duane Gillenwater|Matt Bova': 'Consolation - Round 1',
+            'Mitch Blackwell|Nick Merkel': 'Consolation - Round 1',
+        },
+        16: {
+            'Chris Bova|Jake Blackwell': 'Winners Bracket - Semifinal',
+            'Andrew Bova|Jake Bogardus': 'Winners Bracket - Semifinal',
+            'Jared Hayes|Nick Bova': '5th Place Match',
+            'Chris Merkel|Matt Bova': 'Consolation - Semifinal',
+            'Erin Jacobs|Nick Merkel': 'Consolation - Semifinal',
+            'Duane Gillenwater|Mitch Blackwell': 'Consolation',
+        },
+    },
     2025: {
         15: {
             'Jake Blackwell|Jared Hayes': 'Winners Bracket - Round 1',
